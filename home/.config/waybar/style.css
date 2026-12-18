@@ -1,0 +1,149 @@
+@import url("../colors/colors.css");
+* {
+font-family: Iosevka Nerd Font, Roboto, sans-serif;
+font-size: 13px;
+font-weight: 500;
+}
+/* ----- BAR ------------------------------------------------------------- */
+window#waybar {
+background-color: shade(@background, 0.9);
+color: @foreground;
+border-bottom: 2px solid @color8;
+padding: 2px 8px;
+}
+window#waybar.hidden {
+opacity: 0.2;
+}
+/* ----- WORKSPACES ------------------------------------------------------ */
+#workspaces button {
+margin: 0 4px;
+padding: 2px 6px;
+background: transparent;
+color: @color7;
+border: none;
+border-radius: 0;
+border-bottom: 2px solid transparent;
+transition: border-color 120ms ease, color 120ms ease;
+}
+#workspaces button:hover {
+color: @foreground;
+border-bottom: 2px solid @color7;
+border-radius: 0;
+}
+#workspaces button.active {
+color: @color11;
+border-bottom: 2px solid @color11;
+border-radius: 0;
+}
+#workspaces button.urgent {
+color: @color9;
+border-bottom: 2px solid @color9;
+border-radius: 0;
+}
+/* ----- CENTER TITLE ---------------------------------------------------- */
+#niri-window {
+color: @foreground;
+margin: 0 12px;
+font-weight: 500;
+min-width: 0;
+}
+/* ----- TRAY ------------------------------------------------------------ */
+#tray {
+background: transparent;
+margin: 0 2px 0 6px;
+padding: 0 8px;
+border-right: 1px solid shade(@background, 1.2);
+}
+/* ----- LANGUAGE -------------------------------------------------------- */
+#language {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color2;
+}
+/* ----- IDLE INHIBITOR -------------------------------------------------- */
+#idle_inhibitor {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color1;
+}
+/* ----- WIREPLUMBER ----------------------------------------------------- */
+#wireplumber {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color5;
+}
+#wireplumber.muted {
+color: @color8;
+}
+/* ----- BACKLIGHT ------------------------------------------------------- */
+#backlight {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color3;
+}
+/* ----- BATTERY --------------------------------------------------------- */
+#battery {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color6;
+}
+#battery.warning  { color: @color11; }
+#battery.critical { color: @color9; }
+/* ----- POWER PROFILES -------------------------------------------------- */
+#power-profiles-daemon {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color4;
+}
+#power-profiles-daemon.performance { color: @color9; }
+#power-profiles-daemon.balanced    { color: @color11; }
+#power-profiles-daemon.power-saver { color: @color10; }
+/* ----- CLOCK ----------------------------------------------------------- */
+#clock {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color14;
+}
+/* ----- NOTIFICATION ---------------------------------------------------- */
+#custom-notification {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color3;
+}
+/* ----- NETWORK --------------------------------------------------------- */
+#network {
+background: transparent;
+margin: 0 2px;
+padding: 0 8px;
+border-left: 1px solid shade(@background, 1.2);
+color: @color4;
+}
+/* ----- HOVER EFFECTS -------------------------------------------------- */
+#language:hover,
+#idle_inhibitor:hover,
+#wireplumber:hover,
+#backlight:hover,
+#battery:hover,
+#power-profiles-daemon:hover,
+#clock:hover,
+#custom-notification:hover,
+#network:hover {
+color: @foreground;
+border-bottom: 2px solid @color7;
+}

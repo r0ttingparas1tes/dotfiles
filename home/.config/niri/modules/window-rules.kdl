@@ -1,0 +1,138 @@
+include "games-wrules.kdl"
+workspace "1"
+workspace "2"
+workspace "3"
+// =========================================================================
+// Browsers & PiP
+// =========================================================================
+
+window-rule {
+    match app-id=r#"waterfox-default$"# title="^Picture-in-Picture$"
+    open-floating true
+    open-on-workspace "1"
+}
+
+window-rule {
+    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+    open-floating true
+    open-on-workspace "1"
+}
+
+window-rule {
+    match app-id="firefox" title="- (.*) Mozilla Firefox"
+    default-column-width { proportion 0.5; }
+    default-window-height { proportion 0.6; }
+    open-fullscreen false
+}
+
+window-rule {
+    match app-id="(xdg-desktop-portal)(.*)"
+    match app-id="filepicker"
+    match app-id="org.freedesktop.impl.portal.desktop.kde"
+    default-column-width { proportion 0.5; }
+    default-window-height { proportion 0.8; }
+    open-floating true
+    open-fullscreen false
+}
+
+window-rule {
+    match app-id=r#"com.discordapp.Discord"#
+    match app-id=r#"discord"#
+    open-on-workspace "2"
+}
+/-window-rule {
+    match app-id="^Alacritty$"
+
+    background-effect {
+        blur true
+    }
+}
+layer-rule {
+    match namespace="^launcher$"
+
+    background-effect {
+        blur true
+    }
+}
+
+// =========================================================================
+// Polkits and Security
+// =========================================================================
+window-rule {
+    match app-id="polkit-gnome-authentication-agent-1"
+    open-floating true
+    open-focused true
+    min-width 400
+    max-width 600
+    min-height 200
+    max-height 400
+}
+
+// =========================================================================
+// Pavucontrol and screen capture
+// =========================================================================
+
+window-rule {
+    match app-id="org.pulseaudio.pavucontrol"
+    match title="Volume Control"
+
+    open-floating true
+    default-floating-position x=1030 y=10 relative-to="top-left"
+
+    min-width 500
+    min-height 488
+}
+window-rule {
+    match app-id=r#"^org\.keepassxc\.KeePassXC$"#
+    match app-id=r#"^org\.gnome\.World\.Secrets$"#
+    match title="Bitwarden"
+
+    block-out-from "screen-capture"
+}
+// =========================================================================
+// Utility
+// =========================================================================
+window-rule {
+    match title="Impala"
+
+    open-floating true
+    default-column-width { fixed 811; }
+    default-window-height { fixed 624; }
+}
+
+window-rule {
+    match title="Bluetui"
+
+    open-floating true
+    default-column-width { fixed 811; }
+    default-window-height { fixed 624; }
+}
+
+// =========================================================================
+// Portals
+// =========================================================================
+
+window-rule {
+    match app-id="xdg-desktop-portal-gtk"
+    open-floating true
+}
+
+window-rule {
+    match app-id="xdg-desktop-portal-gnome"
+    open-floating true
+}
+
+window-rule {
+    match app-id="xdg-desktop-portal-kde"
+    open-floating true
+}
+
+// =========================================================================
+// Decorations only
+// =========================================================================
+
+window-rule {
+    geometry-corner-radius 3
+    clip-to-geometry true
+}
+

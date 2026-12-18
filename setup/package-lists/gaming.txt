@@ -1,0 +1,15 @@
+gamemode
+gamescope
+lib32-gamemode
+lib32-gnutls
+lib32-mangohud
+lib32-mesa
+lib32-vkd3d
+lutris
+mangohud
+steam
+umu-launcher
+prismlauncher
+vkd3d
+wine
+winetricks

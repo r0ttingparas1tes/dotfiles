@@ -1,0 +1,9 @@
+cups
+dosfstools
+efibootmgr
+exfatprogs
+iwd
+jfsutils
+ntfs-3g
+ufw
+wireless_tools

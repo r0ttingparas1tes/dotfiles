@@ -1,0 +1,2 @@
+# Delete key
+bindkey '^[[3~' delete-char

@@ -1,0 +1,6 @@
+[Unit]
+Description=Update system age cache
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/system-age

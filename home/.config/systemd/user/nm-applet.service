@@ -1,0 +1,12 @@
+[Unit]
+PartOf=graphical-session.target
+Description=NetworkManager Applet
+After=waybar.service graphical-session.target
+Wants=waybar.service graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/nm-applet
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=Runs AWWW Daemon for wallpapers
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/awww-daemon
+Restart=on-failure

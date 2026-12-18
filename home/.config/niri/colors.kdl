@@ -1,0 +1,19 @@
+layout {
+    focus-ring {
+        active-color "#7aa2f7"
+    }
+
+    border {
+        active-color "#7aa2f7"
+        inactive-color "#414868"
+        urgent-color "#f7768e"
+    }
+
+    shadow {
+        color "rgba(26,27,38,1.0)"
+    }
+}
+
+overview {
+    backdrop-color "#181821"
+}

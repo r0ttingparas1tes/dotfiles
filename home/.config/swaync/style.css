@@ -1,0 +1,328 @@
+@import url("../colors/colors.css");
+
+/* ================= Global ================= */
+* {
+  color: @foreground;
+  font-family: "Iosevka Nerd Font", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 0;
+  transition: color 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+/* ================= Control Center ================= */
+.control-center {
+  background: alpha(shade(@background, 0.9), 0.85);
+  border: 2px solid @color8;
+  padding: 0;
+}
+
+/* ================= Notification Popup Window ================= */
+.notification-window {
+  background: transparent;
+  padding: 4px;
+}
+
+.notification-window .notification {
+  background: alpha(@background, 0.90);
+  border: 2px solid @color8;
+}
+
+/* ================= Scrollbars ================= */
+scrollbar,
+scrollbar slider,
+scrollbar trough {
+  background: transparent;
+  border: none;
+  min-width: 2px;
+  min-height: 2px;
+}
+
+/* ================= Buttons Grid ================= */
+.widget-buttons-grid {
+  background: transparent;
+  padding: 10px 12px;
+  border-bottom: 1px solid @color8;
+}
+
+.widget-buttons-grid flowbox {
+  background: transparent;
+}
+
+.widget-buttons-grid flowbox flowboxchild {
+  background: transparent;
+  padding: 4px;
+  min-width: 155px;
+}
+
+.widget-buttons-grid flowbox flowboxchild button {
+  background: alpha(@color8, 0.15);
+  border: 1px solid @color8;
+  border-bottom: 2px solid transparent;
+  color: @color7;
+  font-size: 18px;
+  min-height: 44px;
+  min-width: 100%;
+  padding: 0;
+}
+
+.widget-buttons-grid flowbox flowboxchild button:hover {
+  background: alpha(@color8, 0.30);
+  color: @foreground;
+  border-bottom: 2px solid @color7;
+}
+
+/* individual button accent colors */
+.widget-buttons-grid flowbox flowboxchild:nth-child(1) button { color: @color6; border-bottom-color: transparent; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(2) button { color: @color1; border-bottom-color: transparent; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(3) button { color: @color5; border-bottom-color: transparent; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(4) button { color: @color3; border-bottom-color: transparent; }
+
+.widget-buttons-grid flowbox flowboxchild:nth-child(1) button:hover { color: @color6; border-bottom-color: @color6; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(2) button:hover { color: @color1; border-bottom-color: @color1; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(3) button:hover { color: @color5; border-bottom-color: @color5; }
+.widget-buttons-grid flowbox flowboxchild:nth-child(4) button:hover { color: @color3; border-bottom-color: @color3; }
+
+/* ================= Inhibitors ================= */
+.widget-inhibitors {
+  background: transparent;
+  padding: 8px 12px;
+  border-bottom: 1px solid @color8;
+}
+
+.widget-inhibitors label {
+  color: @color3;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.widget-inhibitors button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: @color8;
+  padding: 0 6px;
+  font-size: 14px;
+}
+
+.widget-inhibitors button:hover {
+  color: @color3;
+  border-bottom: 2px solid @color3;
+}
+
+/* inhibitor entries */
+.widget-inhibitors .inhibitor {
+  background: alpha(@color8, 0.10);
+  border: 1px solid @color8;
+  border-left: 3px solid @color3;
+  padding: 4px 8px;
+  margin: 2px 0;
+}
+
+.widget-inhibitors .inhibitor label {
+  color: @color7;
+  font-size: 12px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.widget-inhibitors .inhibitor button {
+  color: @color8;
+  font-size: 11px;
+  padding: 0 4px;
+}
+
+.widget-inhibitors .inhibitor button:hover {
+  color: @color1;
+  border-bottom: 2px solid @color1;
+}
+
+/* ================= DND ================= */
+.widget-dnd {
+  background: transparent;
+  padding: 8px 12px;
+  border-bottom: 1px solid @color8;
+}
+
+.widget-dnd label {
+  color: @color4;
+  font-size: 12px;
+}
+
+.widget-dnd switch {
+  min-height: 14px;
+  min-width: 32px;
+  background: alpha(@color8, 0.4);
+  border: 1px solid @color8;
+  border-radius: 0;
+}
+
+.widget-dnd switch:checked {
+  background: alpha(@color4, 0.3);
+  border-color: @color4;
+}
+
+.widget-dnd switch slider {
+  min-width: 12px;
+  min-height: 12px;
+  background: @color7;
+  border: none;
+  border-radius: 0;
+}
+
+.widget-dnd switch:checked slider {
+  background: @color4;
+}
+
+/* ================= Title ================= */
+.widget-title {
+  background: transparent;
+  padding: 8px 12px;
+  border-bottom: 1px solid @color8;
+}
+
+.widget-title label {
+  color: @foreground;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.widget-title button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: @color8;
+  padding: 0 6px;
+  font-size: 14px;
+}
+
+.widget-title button:hover {
+  color: @color1;
+  border-bottom: 2px solid @color1;
+}
+
+/* ================= Notifications ================= */
+.notifications {
+  background: transparent;
+  padding: 4px 6px;
+}
+
+.notification {
+  background: alpha(@background, 0.92);
+  border: 1px solid @color8;
+  border-left: 3px solid @color8;
+  padding: 10px 12px;
+  margin: 4px 0;
+}
+
+.notification:hover {
+  border-color: @color7;
+}
+
+.notification.low      { border-left-color: @color4; }
+.notification.normal   { border-left-color: @color6; }
+.notification.critical { border-left-color: @color1; }
+
+.notification.low:hover,
+.notification.normal:hover,
+.notification.critical:hover {
+  border-color: @color7;
+}
+.notification.low:hover      { border-left-color: @color4; }
+.notification.normal:hover   { border-left-color: @color6; }
+.notification.critical:hover { border-left-color: @color1; }
+
+.summary {
+  font-weight: 600;
+  font-size: 13px;
+  color: @foreground;
+}
+
+.time {
+  font-size: 11px;
+  color: @color8;
+}
+
+.body {
+  font-size: 12px;
+  color: @color7;
+  margin-top: 2px;
+}
+
+.notification-default-action {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.notification-group,
+.notification-row,
+.notification-background {
+  background: transparent;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= Action Buttons ================= */
+.notification-action button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: @color6;
+  padding: 2px 8px;
+  margin: 6px 2px 0 0;
+  font-size: 12px;
+}
+
+.notification-action button:hover {
+  color: @foreground;
+  border-bottom: 2px solid @color7;
+}
+
+/* ================= Close Button ================= */
+.close-button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: @color8;
+  padding: 0 4px;
+  font-size: 11px;
+}
+
+.close-button:hover {
+  color: @color1;
+  border-bottom: 2px solid @color1;
+}
+
+/* ================= Group Buttons ================= */
+.notification-group-collapse-button,
+.notification-group-close-all-button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: @color7;
+  padding: 2px 6px;
+  margin: 2px;
+}
+
+.notification-group-collapse-button:hover,
+.notification-group-close-all-button:hover {
+  color: @foreground;
+  border-bottom: 2px solid @color7;
+}
+
+/* ================= Empty State ================= */
+.empty-state {
+  padding: 24px 12px;
+}
+
+.empty-state label {
+  color: @color8;
+  font-size: 12px;
+}

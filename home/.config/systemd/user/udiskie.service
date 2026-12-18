@@ -1,0 +1,12 @@
+[Unit]
+PartOf=graphical-session.target
+Description=Automount with udiskie
+After=waybar.service graphical-session.target
+Wants=waybar.service graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/udiskie -s -m flat
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

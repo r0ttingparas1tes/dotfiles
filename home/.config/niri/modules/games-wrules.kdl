@@ -1,0 +1,74 @@
+// =========================================================================
+// Steam
+// =========================================================================
+window-rule {
+    match app-id="steam"
+    open-floating true
+    open-on-workspace "3"
+}
+window-rule {
+    match title="^Steam$" app-id="steam"
+    open-floating false
+    open-maximized true
+    open-maximized-to-edges false
+}
+window-rule {
+    match app-id="steam" title="Friends List"
+    open-floating true
+    min-height 744
+    min-width 296
+    default-floating-position x=1210 y=63 relative-to="top-left"
+}
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    default-floating-position x=10 y=10 relative-to="bottom-right"
+}
+window-rule {
+    match app-id="gamescope"
+    open-floating false
+    open-maximized-to-edges true
+    open-on-workspace "3"
+}
+
+// =========================================================================
+// Minecraft
+// =========================================================================
+window-rule {
+    match app-id=r#"^org\.prismlauncher\.PrismLauncher$"#
+    open-floating true
+    open-on-workspace "3"
+}
+window-rule {
+    match app-id=r#"^org\.prismlauncher\.PrismLauncher$"# title=r#"^Prism Launcher [0-9.]+$"#
+    open-floating false
+}
+
+window-rule {
+    match app-id="^Minecraft"
+    open-maximized-to-edges true
+    open-on-workspace "3"
+}
+
+// =========================================================================
+// Specific Games
+// =========================================================================
+
+window-rule {
+    match app-id="isaac-ng.exe"
+    open-floating false
+    open-maximized-to-edges true
+    open-on-workspace "3"
+}
+
+window-rule {
+    match app-id="The Honkers Railway Launcher"
+    open-floating false
+    open-on-workspace "3"
+}
+
+window-rule {
+    match app-id="starrail.exe"
+    open-floating false
+    open-on-workspace "3"
+}
+ 

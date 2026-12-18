@@ -1,0 +1,2 @@
+spawn-at-startup "foot" "--server"
+spawn-at-startup "/usr/lib/pam_kwallet_init"
