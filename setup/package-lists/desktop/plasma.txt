@@ -1,0 +1,29 @@
+# Desktop
+plasma
+
+# File manager
+dolphin
+dolphin-plugins
+
+# KIO and file sharing
+kio-admin
+kio-extras
+kio-fuse
+kdenetwork-filesharing
+
+# Thumbnails
+kdegraphics-thumbnailers
+ffmpegthumbs
+
+# Terminal
+konsole
+
+# File and disk tools
+ark
+kompare
+filelight
+kdf
+kup
+
+# Screenshots
+spectacle

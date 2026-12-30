@@ -1,0 +1,59 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+[flavor]
+dark = "tokyo-night"
+light = "tokyo-night"
+
+# : Manager {{{
+
+[mgr]
+preview_hovered = { underline = true }
+tab_width    = 1
+border_symbol = "│"
+
+# : }}}
+
+
+# : Status {{{
+
+[status]
+separator_open  = ""
+separator_close = ""
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+# : }}}
+
+
+# : Select {{{
+
+[select]
+inactive = {}
+
+# : }}}
+
+
+# : Tasks {{{
+
+[tasks]
+title   = {}
+hovered = { underline = true }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+separator       = "  "
+
+# : }}}
+
+

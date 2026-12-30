@@ -1,0 +1,66 @@
+* {
+  font-family: Iosevka Nerd Font;
+  font-size: 10pt;
+  font-weight: bold;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+window#waybar {
+  background: #1a1b26;
+  color: #c0caf5;
+}
+
+/* tags: occupied is the default, then empty, then selected */
+#workspaces button {
+  min-width: 0;
+  padding: 0 8px;
+  background: transparent;
+  color: #7dcfff;
+  border-bottom: 3px solid transparent;
+}
+
+#workspaces button.empty {
+  color: #c0caf5;
+}
+
+#workspaces button.active {
+  color: #7dcfff;
+  border-bottom-color: #bb9af7;
+}
+
+#workspaces button:hover {
+  background: transparent;
+}
+
+#tray {
+  margin: 0 8px;
+}
+
+#window {
+  margin: 0 12px;
+  color: #c0caf5;
+}
+
+/* right-hand blocks */
+#memory,
+#custom-sep1,
+#custom-kernel,
+#custom-sep2,
+#custom-date,
+#battery {
+  margin-right: 8px;
+  border-bottom: 2px solid transparent;
+}
+
+#memory        { color: #7aa2f7; border-bottom-color: #7aa2f7; }
+#custom-sep1,
+#custom-sep2   { color: #a9b1d6; }
+#custom-kernel { color: #f7768e; border-bottom-color: #f7768e; }
+#custom-date   { color: #7dcfff; border-bottom-color: #7dcfff; }
+#battery       { color: #9ece6a; border-bottom-color: #9ece6a; }

@@ -1,0 +1,59 @@
+# Shells and prompt
+zsh
+bash-completion
+starship
+
+# Dotfiles
+stow
+
+# Modern CLI tools
+bat
+eza
+tree
+ripgrep-all
+yq
+parallel
+pv
+socat
+nano
+fd
+fzf
+ripgrep
+jq
+zoxide
+
+# Documentation
+man-db
+man-pages
+tldr
+
+# System monitoring and processes
+btop
+htop
+lsof
+psmisc
+
+# System info and eye candy
+fastfetch
+hyfetch
+
+# Archives
+zip
+unzip
+unrar
+unarchiver
+cabextract
+xarchiver
+7zip
+
+# Downloads, remote access and networking
+wget
+openssh
+rsync
+
+# Encryption
+gocryptfs
+
+# Installation and packages
+arch-install-scripts
+flatpak

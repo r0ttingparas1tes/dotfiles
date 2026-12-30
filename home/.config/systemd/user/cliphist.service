@@ -1,0 +1,15 @@
+[Unit]
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/sh -c '\
+  wl-paste --type text --watch cliphist store & \
+  wl-paste --type image --watch cliphist store \
+'
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

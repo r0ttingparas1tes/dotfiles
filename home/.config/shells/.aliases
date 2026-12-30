@@ -1,0 +1,44 @@
+# ----------------
+# Utilities
+# ----------------
+alias systemlogs='journalctl -b'
+
+alias cleanup='pacman -Qtdq | sudo pacman -Rsn -'
+
+# ----------------
+# Navigation
+# ----------------
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+
+# ----------------
+# Safety nets
+# ----------------
+alias rm='rm -I'
+alias cp='cp -i'
+alias mv='mv -i'
+alias mkdir='mkdir -pv'
+# ----------------
+# Colorized output
+# ----------------
+alias grep='grep --color=auto'
+alias diff='diff --color=auto'
+alias ip='ip -color=auto'
+
+# ----------------
+# File listing
+# ----------------
+alias ls='eza --icons --almost-all --group-directories-first'
+alias la='eza --long --almost-all --group --header --total-size'
+alias tree='eza --tree --icons'
+# ----------------
+# Config editing
+# ----------------
+alias edit-aliases='$EDITOR $DOTCONF/shells/.aliases'
+alias edit-functions='$EDITOR $DOTCONF/shells/.functions'
+
+# ----------------
+# Fetch
+# ----------------
+alias neofetch='hyfetch'

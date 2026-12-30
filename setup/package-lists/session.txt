@@ -1,0 +1,18 @@
+# Needed by both desktops
+matugen
+breeze
+breeze-gtk
+papirus-icon-theme
+bibata-cursor-theme-bin
+ly
+wl-clipboard
+xdg-utils
+xdg-user-dirs
+kwalletmanager
+pipewire-audio
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+wireplumber
+networkmanager
+bluez

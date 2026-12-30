@@ -1,0 +1,32 @@
+# Boot and memory
+efibootmgr
+zram-generator
+
+# Disks and partitioning
+parted
+smartmontools
+
+# Filesystems
+dosfstools
+exfatprogs
+jfsutils
+ntfs-3g
+cifs-utils
+
+# Networking and firewall
+iwd
+wireless_tools
+ufw
+ethtool
+
+# Hardware info and sensors
+pciutils
+usbutils
+lm_sensors
+
+# Power and performance
+tuned
+tuned-ppd
+
+# Printing
+cups

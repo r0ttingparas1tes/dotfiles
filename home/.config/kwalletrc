@@ -1,0 +1,6 @@
+[Wallet]
+First Use=false
+Enabled=true
+
+[org.freedesktop.secrets]
+apiEnabled=true

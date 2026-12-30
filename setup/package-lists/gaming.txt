@@ -1,0 +1,36 @@
+# Launchers and game clients
+steam
+lutris
+umu-launcher
+
+# Minecraft
+prismlauncher
+minecraft-launcher
+betacraft-launcher-bin
+
+# Wine compatibility
+wine
+winetricks
+
+# Graphics and Vulkan
+lib32-mesa
+vkd3d
+lib32-vkd3d
+mesa-utils
+vulkan-tools
+
+# Performance and overlays
+gamemode
+lib32-gamemode
+gamescope
+mangohud
+lib32-mangohud
+
+# Controllers and devices
+steam-devices
+
+# Remote play
+parsec-bin
+
+# Libraries
+lib32-gnutls

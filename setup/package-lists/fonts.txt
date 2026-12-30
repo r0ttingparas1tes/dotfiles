@@ -1,0 +1,33 @@
+# Noto
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+noto-fonts-extra
+
+# General UI and documents
+ttf-dejavu
+ttf-liberation
+ttf-roboto
+otf-fira-sans
+
+# Monospace
+otf-fira-mono
+ttf-fira-code
+ttf-hack
+ttf-jetbrains-mono
+ttc-iosevka
+terminus-font
+
+# Nerd Fonts
+otf-aurulent-nerd
+otf-droid-nerd
+otf-firamono-nerd
+ttf-firacode-nerd
+ttf-iosevka-nerd
+ttf-jetbrains-mono-nerd
+ttf-noto-nerd
+
+# Icons and symbols
+awesome-terminal-fonts
+otf-font-awesome
+woff2-font-awesome

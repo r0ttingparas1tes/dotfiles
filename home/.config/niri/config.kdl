@@ -1,0 +1,98 @@
+include "colors.kdl"
+include "modules/autostart.kdl"
+include "modules/window-rules.kdl"
+include "modules/keybinds.kdl"
+include "modules/theme.kdl"
+
+input {
+    keyboard {
+        xkb {
+            layout "latam"
+        }
+        numlock
+    }
+    touchpad {
+        tap
+        natural-scroll
+        accel-profile "flat"
+    drag true
+    scroll-factor 0.6
+    }
+    mouse {
+        accel-profile "flat"
+    scroll-factor 0.6
+    }
+    focus-follows-mouse max-scroll-amount="95%"
+}
+
+output "eDP-1" {
+    mode "1920x1080"
+    position x=0 y=0
+    scale 1.25
+    transform "normal"
+}
+output "Technical Concepts Ltd MGMG2430 000000000000" {
+    mode "1920x1080@179.998"
+    position x=0 y=0
+    scale 1.0
+    transform "normal"
+}
+
+cursor {
+    hide-when-typing
+    hide-after-inactive-ms 1000
+}
+
+layout {
+    gaps 6
+    center-focused-column "never"
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+    default-column-width { proportion 0.5; }
+    focus-ring {
+    off
+        width 2
+    }
+    border {
+    on
+        width 2
+    }
+    shadow {
+        on
+        softness 30
+        spread 5
+        offset x=0 y=5
+    }
+
+    struts {
+        // left 64
+        // right 64
+        // top 64
+        // bottom 64
+    }
+}
+
+hotkey-overlay {
+    skip-at-startup
+}
+prefer-no-csd
+
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+animations {
+   on
+}
+
+gestures {
+    hot-corners {
+    off
+    }
+}
+
+debug {
+    deactivate-unfocused-windows
+}
+

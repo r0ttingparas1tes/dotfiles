@@ -1,0 +1,4 @@
+spawn-at-startup "foot" "--server"
+spawn-at-startup "/usr/lib/pam_kwallet_init"
+spawn-at-startup "kded6"
+spawn-at-startup "dbus-update-activation-environment" "--systemd" "--all"

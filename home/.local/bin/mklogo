@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Usage: mklogo [-i] [-s size] image
+set -euo pipefail
+
+usage="usage: mklogo [-i] [-s size] image"
+invert=()
+size=40
+dir="$HOME/Projects/dotfiles/home/.config/fastfetch/logos"
+
+while getopts "is:h" opt; do
+    case $opt in
+        i) invert=(--invert) ;;
+        s) size=$OPTARG ;;
+        h) echo "$usage"; exit 0 ;;
+        *) echo "$usage" >&2; exit 1 ;;
+    esac
+done
+shift $((OPTIND - 1))
+
+[[ $# -eq 1 && -f $1 ]] || { echo "$usage" >&2; exit 1; }
+
+name=$(basename "$1")
+name=${name%.*}
+
+mkdir -p "$dir"
+chafa --format=symbols --symbols=braille --colors=none \
+    "${invert[@]}" --size="$size" "$1" > "$dir/$name"
+
+cat "$dir/$name"

@@ -1,0 +1,46 @@
+# Compositor
+niri
+xwayland-satellite
+
+# Desktop shell
+waybar
+fuzzel
+swaync
+wlogout
+foot
+
+# Wallpaper and theming
+awww
+nwg-look
+# qt6ct-kde
+
+# Login, idle and lock
+hypridle
+hyprlock
+
+# Clipboard, input and utilities
+cliphist
+wtype
+bemoji
+brightnessctl
+wlopm
+udiskie
+hyprpicker
+wayland-logout
+
+# Portals
+xdg-desktop-portal-gnome
+xdg-desktop-portal-gtk
+xdg-desktop-portal-kde
+
+# Networking and Bluetooth
+network-manager-applet
+impala
+bluetui
+
+# Borrowed from the plasma group
+polkit-kde-agent
+plasma-integration
+kwallet-pam
+ksshaskpass
+kded

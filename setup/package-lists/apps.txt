@@ -1,0 +1,36 @@
+# Terminals
+kitty
+alacritty
+
+# File management
+yazi
+nautilus
+
+# Browsers
+firefox
+waterfox-bin
+brave-origin-bin
+helium-browser-bin
+
+# Communication
+discord
+signal-desktop
+
+# File sharing
+localsend
+qbittorrent
+nicotine+
+
+# Office and spelling
+onlyoffice-bin
+hunspell
+
+# Speech
+speech-dispatcher
+
+# Hardware
+piper
+
+# Libraries
+libayatana-appindicator
+libappindicator-gtk3

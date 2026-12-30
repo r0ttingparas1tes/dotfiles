@@ -1,0 +1,90 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+MUSIC_ROOT="$HOME/Music"
+SRC="$MUSIC_ROOT/flacs"
+DST="$MUSIC_ROOT/mp3"
+
+LOG_CONVERT="$MUSIC_ROOT/conversion.log"
+LOG_MOVE="$SRC/moved.log"
+
+JOBS=6
+
+mkdir -p "$DST"
+: > "$LOG_CONVERT"
+: > "$LOG_MOVE"
+
+export SRC DST LOG_CONVERT LOG_MOVE
+
+# -------------------------
+# 1) Convert lossless -> MP3
+# -------------------------
+convert_one() {
+    src="$1"
+    rel="${src#"$SRC"/}"
+
+    outdir="$DST/$(dirname "$rel")"
+    base="$(basename "$rel")"
+    name="${base%.*}"
+
+    final="$outdir/$name.mp3"
+    tmp="$final.tmp"
+
+    mkdir -p "$outdir"
+
+    if [[ -f "$final" ]]; then
+        echo "[SKIP] $rel" >> "$LOG_CONVERT"
+        return 0
+    fi
+
+    if ffmpeg -nostdin -loglevel error -y \
+        -threads 1 \
+        -i "$src" \
+        -map 0:a \
+        -map_metadata 0 \
+        -map 0:v? \
+        -c:a libmp3lame -q:a 2 \
+        -c:v copy \
+        -disposition:v attached_pic \
+        -f mp3 \
+        "$tmp"
+    then
+        mv -f "$tmp" "$final"
+        echo "[OK]   $rel" >> "$LOG_CONVERT"
+    else
+        rm -f "$tmp"
+        echo "[FAIL] $rel" >> "$LOG_CONVERT"
+        return 1
+    fi
+}
+
+export -f convert_one
+
+find "$SRC" -type f \( \
+    -iname '*.flac' -o \
+    -iname '*.wav'  -o \
+    -iname '*.aiff' -o \
+    -iname '*.alac' \
+\) -print0 |
+xargs -0 -n 1 -P "$JOBS" bash -c 'convert_one "$@"' _
+
+# -----------------------------------
+# 2) Move lossy files -> MP3 dir + rm
+# -----------------------------------
+find "$SRC" -type f \( \
+    -iname '*.mp3'  -o \
+    -iname '*.m4a'  -o \
+    -iname '*.aac'  -o \
+    -iname '*.ogg'  -o \
+    -iname '*.opus' \
+\) -print0 |
+while IFS= read -r -d '' src; do
+    rel="${src#"$SRC"/}"
+    dst="$DST/$rel"
+
+    mkdir -p "$(dirname "$dst")"
+    mv -f "$src" "$dst"
+
+    echo "[MOVE] $rel" >> "$LOG_MOVE"
+done
+

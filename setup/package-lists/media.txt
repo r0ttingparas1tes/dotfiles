@@ -1,0 +1,49 @@
+# Music library and tagging
+beets
+picard
+python-langdetect
+
+# MPD
+mpd
+mpc
+mpd-mpris
+rmpc
+
+# Video players
+mpv
+mpv-mpris
+vlc
+
+# GStreamer codecs
+gst-libav
+gst-plugins-good
+gst-plugins-bad
+
+# Audio effects and mixing
+easyeffects
+calf
+lsp-plugins-lv2
+mda.lv2
+zam-plugins-lv2
+pulsemixer
+cava
+pwvucontrol
+
+# Viewers
+loupe
+gnome-font-viewer
+yelp
+
+# Media processing and previews
+ffmpeg
+imagemagick
+chafa
+resvg
+poppler
+
+# Image formats
+libheif
+
+# Media control and downloads
+playerctl
+yt-dlp

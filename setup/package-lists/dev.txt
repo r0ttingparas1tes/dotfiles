@@ -1,0 +1,69 @@
+# Build tools and compilers
+base-devel
+clang
+cmake
+mingw-w64-gcc
+rustup
+
+# Debugging and profiling
+gdb
+perf
+
+# Arch packaging and licensing
+devtools
+namcap
+reuse
+
+# Version control
+git
+mercurial
+subversion
+
+# Editors and terminal
+neovim
+vim
+visual-studio-code-bin
+tmux
+
+# Language servers, linters and formatters
+bash-language-server
+shellcheck
+shfmt
+lua-language-server
+rust-analyzer
+tree-sitter-cli
+
+# Java
+jdk-openjdk
+jdk25-openjdk
+jre8-openjdk
+visualvm
+jdtls
+
+# JavaScript
+nvm
+deno
+
+# Containers, networking and databases
+docker
+docker-compose
+cloudflared
+mariadb-clients
+
+# Game development
+godot
+
+# Libraries
+libxaw
+
+# CLI output and diagrams
+glow
+gum
+graphviz
+
+# Python
+python
+pyright
+ruff
+python-debugpy
+vscode-langservers-extracted
