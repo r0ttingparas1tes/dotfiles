@@ -2,7 +2,7 @@
 #![enable(unwrap_newtypes)]
 #![enable(unwrap_variant_newtypes)]
 (
-    address: "/run/user/1000/mpd",
+    address: "/run/user/1000/mpd/socket",
     password: None,
     extra_yt_dlp_args: ["--cookies", "/home/jazz/.config/rmpc/cookies.txt"],
     theme: "tokyo-night",

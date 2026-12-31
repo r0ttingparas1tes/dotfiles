@@ -20,7 +20,7 @@ export _JAVA_AWT_WM_NONREPARENTING=1
 
 export EDITOR="nvim"
 
-export MPD_HOST="$XDG_RUNTIME_DIR/mpd"
+# export MPD_HOST="$XDG_RUNTIME_DIR/mpd"
 # ----------------
 # Development
 # ----------------
